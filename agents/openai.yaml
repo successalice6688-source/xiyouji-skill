@@ -1,0 +1,4 @@
+interface:
+  display_name: "西游记"
+  short_description: "沿用西游记角色，从讨论分镜到制作普通话配音与英文字幕动画"
+  default_prompt: "请用 $xiyouji 沿用已确认的星河西游角色，先讨论下一集的剧情、分镜和对白。"
